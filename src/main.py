@@ -24,4 +24,4 @@ print(f"😓 Peor estudiante: {peor} ({promedio_estudiantes[peor]})")
 # Exportar estadísticas a CSV
 os.makedirs('output', exist_ok=True)
 estadisticas.to_csv('output/resumen.csv')
-print("\n✅ Archivo 'resumen.csv' generado en la carpeta output/")
+print("\nArchivo 'resumen.csv' generado en la carpeta output/")
